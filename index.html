@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concept Science Centre</title>
+
+<!-- Futuristic Font -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+
+<style>.subtitle {
+    font-size: 14px;
+    color: #ccc;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}typing {
+    font-size: 32px;
+    font-weight: bold;
+    color: #00ffcc;
+    border-right: 3px solid #00ffcc;
+    white-space: nowrap;
+    overflow: hidden;
+    display: inline-block;
+}.bottom-section {
+    text-align: center;
+    padding: 40px;
+    color: #ccc;
+}
+
+.bottom-section h3 {
+    color: #00ffcc;
+}
+
+.bottom-social a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 20px;
+    background: #111;
+    color: white;
+    box-shadow: 0 0 10px #00ffcc;
+    transition: 0.3s;
+}
+
+.bottom-social a:hover {
+    transform: scale(1.1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    color: white;
+    background: linear-gradient(270deg, #000000, #001f1f, #000000);
+    background-size: 600% 600%;
+    animation: bgMove 10s ease infinite;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* HEADER */
+header {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    background: linear-gradient(90deg, #ffffff, #d4d444, #d9ff00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 30px;
+font-family: Verdana;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #00ffcc;
+}
+
+.hero p {
+    color: #ccc;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+/* GLASS CARD */
+ .card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 1px;
+    overflow: hidden;
+    box-shadow: 0 0 15px #00ffcc;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 30px #00ffcc;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* LIGHTBOX */
+.lightbox {
+    position: fixed;
+    display: none;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 80%;
+}
+
+/* CALL BUTTON */
+.call-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(45deg, #00ffcc, #00ccff);
+    color: black;
+    padding: 15px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 20px #00ffcc;
+    transition: 0.3s;
+}
+
+.call-btn:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <span class="typing"></span>
+    <header>
+    <span class="typing"></span>
+    <p class="subtitle">ANCHAL/KARUKONE</p>
+</header>
+</header>
+<section class="hero">
+    <h2>Learn Science the Smart Way</h2>
+    <p>Join us for better understanding & success</p>
+</section>
+
+<div class="gallery">
+    <div class="card">
+        <img src="poster3.jpg" onclick="openLightbox(this.src)">
+    </div>
+    <div class="card">
+        <img src="poster1.jpg" onclick="openLightbox(this.src)">
+    </div>
+    <div class="card">
+        <img src="new1.jpg" onclick="openLightbox(this.src)">
+    </div>
+    <div class="card">
+        <img src="new2.jpg" onclick="openLightbox(this.src)">
+    </div>
+</div> <div class="bottom-section">
+    </div>
+    <h3> 
+    <p>📌Follow us on social media for more updates</p>
+
+    <div class="bottom-social">
+        <a href="https://www.instagram.com/concept_science_centre_?igsh=cnppb21zc2tvNm85" target="_blank">📸 Instagram</a>
+        <a href="https://www.facebook.com/share/1GVNuS3CRE/" target="_blank">📘 Facebook</a>
+    </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+<!-- Call Button -->
+<a href="tel:9947361513" class="call-btn">📞 Call Now</a>
+
+<footer>
+    ©
+          Since 2016
+</footer>
+
+<script>
+function openLightbox(src){
+    document.getElementById("lightbox").style.display="flex";
+    document.getElementById("lightbox-img").src=src;
+}
+
+function closeLightbox(){
+    document.getElementById("lightbox").style.display="none";
+}
+</script>
+
+<script>
+const text = "CONCEPT SCIENCE CENTRE";
+let i = 0;
+
+function typeWriter() {
+    if (i < text.length) {
+        document.querySelector(".typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 120);
+    }
+}
+
+typeWriter();
+</script></body>
+</html>
